@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="90" fill="#f0f4ff" opacity="0.3"/>
+  
+  <!-- Lightbulb body -->
+  <ellipse cx="100" cy="80" rx="25" ry="35" fill="#F59E0B"/>
+  
+  <!-- Lightbulb shine reflection -->
+  <ellipse cx="90" cy="60" rx="10" ry="15" fill="#FCD34D" opacity="0.6"/>
+  
+  <!-- Lightbulb base -->
+  <rect x="85" y="110" width="30" height="8" fill="#64748b" rx="2"/>
+  
+  <!-- Spiral filament -->
+  <path d="M 95 115 Q 92 125 100 135 Q 108 125 105 115" stroke="#FCD34D" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Light rays -->
+  <line x1="65" y1="50" x2="50" y2="35" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="100" y1="30" x2="100" y2="10" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="135" y1="50" x2="150" y2="35" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="100" y="170" font-family="Arial" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Smart Tips</text>
+</svg>
